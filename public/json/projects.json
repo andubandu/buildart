@@ -1,15 +1,62 @@
 [
     {
+    "id": 5,
+    "name": "დავარის #32 / DAVARI #32",
+    "subtitle": "დავარის #32 მიმდინარე პროექტი, დარჩენილია 3 ბინა",
+    "subtitle_en": "Davari #32 ongoing project, 3 apartments remaining",
+    "location": "თბილისი",
+    "location_en": "Tbilisi",
+    "status": "vacant",
+    "year": 2026,
+    "apartments": 25,
+    "floors": null,
+    "image": "/pictures/davari/day.png",
+    "other_images": [
+      "/pictures/davari/136.4.jpg",
+      "/pictures/davari/147.1.jpg",
+      "/pictures/davari/44.6.jpg",
+      "/pictures/davari/45.7.jpg",
+      "/pictures/davari/48.4.jpg",
+      "/pictures/davari/49.8.jpg",
+      "/pictures/davari/51.0.jpg",
+      "/pictures/davari/66.9.jpg",
+      "/pictures/davari/72.5.jpg",
+      "/pictures/davari/day2.jpg",
+      "/pictures/davari/day3.jpg"
+    ],
+    "apartments_available": 3
+  },
+  {
+    "id": 4,
+    "name": "ასმათის #17 / ASMATI #17",
+    "subtitle": "ასმათის #17 დასრულებული და ექსპლuატაციაში მიღებული კორპუსი, ყველა ბინა გაყიდულია",
+    "subtitle_en": "Asmati #17 completed and commissioned building, all apartments are sold",
+    "location": "თბილისი",
+    "location_en": "Tbilisi",
+    "status": "completed",
+    "year": 2025,
+    "apartments": 30,
+    "floors": null,
+    "image": "/pictures/asmati/morning.png",
+    "other_images": [
+      "/pictures/asmati/41.8m2.png",
+      "/pictures/asmati/55.6m2.png",
+      "/pictures/asmati/evening.png",
+      "/pictures/asmati/night.png"
+    ],
+    "apartments_available": 0
+  },
+  {
     "id": 1,
     "name": "მირიან მეფის ქუჩა #44 / MIRIAN MEPE STREET #44",
-    "subtitle": "მირიან მეფის ქუჩა #44 დასრულებული და ექსპლუატაციაში მიღებული პროექტი, ყველა ბინა გაყიდულია",
+    "subtitle": "მირიან მეფის ქუჩა #44 დასრულებული და ექსპლuატაციაში მიღებული პროექტი, ყველა ბინა გაყიდულია",
     "subtitle_en": "Mirian Mepe Street #44 completed and commissioned project, all apartments are sold",
     "location": "დიღომი, თბილისი",
     "location_en": "Dighomi, Tbilisi",
     "status": "completed",
-    "year": 2027,
-    "apartments": 42,
-    "floors": 6,
+    "year": 2024,
+    "apartments": 37,
+    "floors": null,
     "image": "/pictures/mirian-mepe/morning_render.png",
     "other_images": [
       "/pictures/mirian-mepe/50.2.jpg",
@@ -18,19 +65,21 @@
       "/pictures/mirian-mepe/72.7.jpg",
       "/pictures/mirian-mepe/72.7 TRANSPARENT.png",
       "/pictures/mirian-mepe/73.8 TRANSPARENT.png"
-    ]
+    ],
+    "apartments_available": 0
+
   },
   {
     "id": 2,
     "name": "ნესტან-დარეჯანის #6 / NESTAN-DAREJANI #6",
-    "subtitle": "ნესტან-დარეჯანის #6 დასრულებული და ექსპლუატაციაში მიღებული კორპუსი, ყველა ბინა გაყიდულია",
+    "subtitle": "ნესტან-დარეჯანის #6 დასრულებული და ექსპლuატაციაში მიღებული კორპუსი, ყველა ბინა გაყიდულია",
     "subtitle_en": "Nestan-Darejani #6 completed and commissioned building, all apartments are sold",
     "location": "დიღომი, თბილისი",
     "location_en": "Dighomi, Tbilisi",
     "status": "completed",
-    "year": 2027,
-    "apartments": 42,
-    "floors": 6,
+    "year": 2022,
+    "apartments": 30,
+    "floors": null,
     "image": "/pictures/nestan-darejan/morning_render.jpg",
     "other_images": [
       "/pictures/nestan-darejan/night_render.jpg",
@@ -39,19 +88,20 @@
       "/pictures/nestan-darejan/64,2 ბინა ნესტან დარეჯანი.jpg",
       "/pictures/nestan-darejan/65,7 ბინა ნესტან დარეჯანი.jpg",
       "/pictures/nestan-darejan/69,4 ბინა ნესტან დარეჯანი.jpg"
-    ]
+    ],
+    "apartments_available": 0
   },
-   {
+  {
     "id": 3,
     "name": "ნ.ჟვანიას #43 / N.JVANIA #43",
-    "subtitle": "ნ. ჟვანიას ქ.#43 დასრულებული და ექსპლუატაციაში მიღებული კორპუსი, ყველა ბინა გაყიდულია",
+    "subtitle": "ნ. ჟვანიას ქ.#43 დასრულებული და ექსპლuატაციაში მიღებული კორპუსი, ყველა ბინა გაყიდულია",
     "subtitle_en": "N. Jvania #43 completed and commissioned building, all apartments are sold",
     "location": "ვაკე, თბილისი",
     "location_en": "Vake, Tbilisi",
     "status": "completed",
-    "year": 2026,
-    "apartments": 41,
-    "floors": 6,
+    "year": 2021,
+    "apartments": 12,
+    "floors": null,
     "image": "/pictures/jvania/ჟვანია morning.jpg",
     "other_images": [
       "/pictures/jvania/2 ფასადი (2).jpg",
@@ -59,6 +109,7 @@
       "/pictures/jvania/ჟვანია (1) - Copy.jpg",
       "/pictures/jvania/ჟვანია (2).jpg",
       "/pictures/jvania/ჟვანია (3) - Copy.jpg"
-    ]
+    ],
+    "apartments_available": 0
   }
 ]

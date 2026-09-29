@@ -16,7 +16,7 @@ export class ProjectPanel {
   protected readonly translationService = inject(TranslationService);
 
   protected readonly loaded = signal(false);
-  protected readonly statusLabel = computed(() => STATUS_LABEL[this.project().status]);
+  protected readonly statusLabel = computed(() => STATUS_LABEL[this.project().status](this.project()));
   protected readonly paddedIndex = computed(() =>
     this.index().toString().padStart(2, '0'),
   );

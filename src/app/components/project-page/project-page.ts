@@ -156,7 +156,7 @@ export class ProjectPage {
 
   protected readonly statusLabel = computed(() => {
     const p = this.project();
-    return p ? STATUS_LABEL[p.status] : '';
+    return p ? STATUS_LABEL[p.status](p) : '';
   });
 
   protected readonly loaded = computed(() => this.projects().length > 0);
