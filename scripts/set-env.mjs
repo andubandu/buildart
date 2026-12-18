@@ -23,8 +23,8 @@ if (existsSync(envPath)) {
   }
 }
 
-const apiUrl = process.env.API_URL || envVars.API_URL || 'https://baas-buildart.vercel.app';
-const adminPassword = process.env.ADMIN_PASSWORD || envVars.ADMIN_PASSWORD || '';
+const apiUrl = 'https://baas-buildart.vercel.app';
+const adminPassword = process.env.ADMIN_PASSWORD || envVars.ADMIN_PASSWORD
 
 const targetPath = resolve(process.cwd(), 'src/environments/environment.ts');
 mkdirSync(dirname(targetPath), { recursive: true });
