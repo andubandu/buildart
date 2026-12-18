@@ -3,17 +3,18 @@
   margin: 0 auto;
   padding: 6rem 2rem;
   padding-left: calc(var(--rail-w) + 2rem);
-  color: var(--text-color, #1a1a1a);
+  color: var(--ink);
 }
 
 .contact-header {
   text-align: left;
   margin-bottom: 5rem;
-  border-left: 6px solid var(--primary-color, #000);
+  border-left: 6px solid #fff;
   padding-left: 2rem;
 }
 
 .contact-header h1 {
+  font-family: var(--font-display);
   font-size: 3.5rem;
   margin: 0 0 1rem 0;
   font-weight: 800;
@@ -24,7 +25,7 @@
 
 .contact-header p {
   font-size: 1.4rem;
-  color: var(--text-muted, #666);
+  color: var(--ink-soft);
   margin: 0;
 }
 
@@ -50,7 +51,8 @@
     text-transform: uppercase;
     letter-spacing: 1px;
     display: block;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--line);
+    color: var(--accent);
     padding-bottom: 0.5rem;
   }
 }
@@ -65,7 +67,7 @@
   font-weight: 700;
   text-transform: uppercase;
   font-size: 0.8rem;
-  color: var(--text-muted, #666);
+  color: var(--ink-soft);
   margin-bottom: 0.5rem;
   letter-spacing: 1px;
 }
@@ -77,7 +79,7 @@
   transition: color 0.2s;
 
   &:hover {
-    color: var(--primary-color, #000);
+    color: var(--accent);
     text-decoration: underline;
   }
 }
@@ -93,16 +95,16 @@
   color: inherit;
   font-size: 0.9rem;
   padding: 0.5rem 1rem;
-  border: 1px solid #ddd;
+  border: 1px solid var(--line);
   border-radius: 0;
   transition: all 0.2s;
   text-transform: uppercase;
   font-weight: 600;
 
   &:hover {
-    background: var(--primary-color, #000);
-    color: #fff;
-    border-color: var(--primary-color, #000);
+    background: var(--accent);
+    color: var(--brand-ink);
+    border-color: var(--accent);
   }
 }
 
@@ -113,9 +115,9 @@
 
 .cta-card {
   width: 100%;
-  background: #fff;
+  background: var(--paper-2);
   padding: 3rem;
-  border: 1px solid #eee;
+  border: 1px solid var(--line);
   border-radius: 0;
   display: flex;
   flex-direction: column;
@@ -132,7 +134,7 @@
 
 .cta-card p {
   font-size: 1.2rem;
-  color: var(--text-muted, #666);
+  color: var(--ink-soft);
   margin: 0 0 2.5rem 0;
   line-height: 1.6;
 }
@@ -141,8 +143,8 @@
   display: inline-block;
   width: fit-content;
   padding: 1.2rem 2rem;
-  background: var(--primary-color, #000);
-  color: #fff;
+  background: #fff;
+  color: var(--brand-ink);
   text-decoration: none;
   font-size: 1rem;
   font-weight: 700;
@@ -152,6 +154,6 @@
   border-radius: 0;
 
   &:hover {
-    background: #333;
+    background: var(--accent);
   }
 }

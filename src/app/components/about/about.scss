@@ -3,7 +3,7 @@
   margin: 0 auto;
   padding: 6rem 2rem 6rem 2rem;
   padding-left: calc(var(--rail-w) + 2rem);
-  color: var(--text-color, #1a1a1a);
+  color: var(--ink);
   line-height: 1.7;
   font-family: inherit;
 }
@@ -11,11 +11,12 @@
 .about-header {
   text-align: left;
   margin-bottom: 5rem;
-  border-left: 6px solid var(--primary-color, #000);
+  border-left: 6px solid #fff;
   padding-left: 2rem;
 }
 
 .about-header h1 {
+  font-family: var(--font-display);
   font-size: 3.5rem;
   margin: 0 0 1rem 0;
   font-weight: 800;
@@ -26,7 +27,7 @@
 
 .about-header .lead {
   font-size: 1.4rem;
-  color: var(--text-muted, #666);
+  color: var(--ink-soft);
   margin: 0;
   font-weight: 400;
 }
@@ -40,9 +41,11 @@
   margin-bottom: 2rem;
   font-weight: 700;
   text-transform: uppercase;
+  color: var(--ink);
   letter-spacing: 1px;
   display: block;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
   padding-bottom: 0.5rem;
 }
 
@@ -57,19 +60,20 @@
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 0; // Removing gap for a seamless grid look
   margin-top: 3rem;
-  border: 1px solid #eee;
+  border: 1px solid var(--line);
 }
 
 .approach-item {
   padding: 2.5rem;
-  background: #fff;
-  border: 1px solid #eee;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
   border-radius: 0; // Explicitly no round borders
   text-align: left;
-  transition: background 0.3s ease;
+  transition: background 0.3s ease, border-color 0.3s ease;
 
   &:hover {
-    background: #fafafa;
+    background: rgba(143, 199, 185, 0.08);
+    border-color: var(--accent);
   }
 }
 
@@ -78,10 +82,11 @@
   font-size: 1.3rem;
   font-weight: 700;
   text-transform: uppercase;
+  color: var(--ink);
 }
 
 .approach-item p {
   font-size: 1rem;
-  color: var(--text-muted, #666);
+  color: var(--ink-soft);
   margin: 0;
 }
