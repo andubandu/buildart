@@ -56,11 +56,11 @@ import { Project } from '../../models/project';
             </button>
 
             <ul id="menu-projects-list" class="menu__sub">
-              @for (project of projects(); track project.id) {
+              @for (project of projects(); track project._id ?? project.id) {
                 <li>
                   <button
                     type="button"
-                    (click)="select.emit(project.id)"
+                    (click)="select.emit((project._id ?? project.id)!)"
                     [attr.aria-label]="project.name + ', ' + project.location"
                   >
                     <span class="menu__sub-name">{{ project.name }}</span>
@@ -101,7 +101,7 @@ export class MenuOverlay {
   readonly projects = input<Project[]>([]);
 
   readonly close = output<void>();
-  readonly select = output<number>();
+  readonly select = output<string | number>();
 
   private readonly closeBtn = viewChild<ElementRef<HTMLButtonElement>>('closeBtn');
 

@@ -11,13 +11,13 @@
       </div>
     </section>
 
-    @for (project of projects(); track project.id; let i = $index) {
+    @for (project of projects(); track project._id ?? project.id; let i = $index) {
       <a
         class="panel-link"
-        [routerLink]="['/project', project.id]"
+        [routerLink]="['/project', project._id ?? project.id]"
         [attr.aria-label]="project.name + ' - ' + getProjectLocation(project) + (getProjectSubtitle(project) ? ' — ' + getProjectSubtitle(project) : '')"
       >
-        <app-project-panel [id]="'panel-' + project.id" [project]="project" [index]="i + 1" />
+        <app-project-panel [id]="'panel-' + (project._id ?? project.id)" [project]="project" [index]="i + 1" />
       </a>
     }
 

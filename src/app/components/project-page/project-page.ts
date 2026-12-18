@@ -35,12 +35,12 @@ export class ProjectPage {
   });
 
   private readonly id = toSignal(
-    this.route.paramMap.pipe(map((pm) => Number(pm.get('id')))),
-    { initialValue: NaN },
+    this.route.paramMap.pipe(map((pm) => pm.get('id') ?? '')),
+    { initialValue: '' },
   );
 
   protected readonly project = computed(() =>
-    this.projects().find((p) => p.id === this.id()),
+    this.projects().find((p) => (p._id ?? String(p.id)) === this.id()),
   );
 
   protected get subtitle() {

@@ -58,3 +58,7 @@ Thumbs.db
 tree.txt
 
 justincase.txt
+
+# Environment variables
+.env
+src/environments/environment.ts

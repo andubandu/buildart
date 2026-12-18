@@ -22,7 +22,7 @@ export class App {
 
   protected readonly menuOpen = signal(false);
 
-  protected goToProject(id: number): void {
+  protected goToProject(id: string | number): void {
     this.menuOpen.set(false);
     this.router.navigate(['/project', id]);
   }
