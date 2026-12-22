@@ -59,7 +59,9 @@ export class SideRail {
   protected readonly translationService = inject(TranslationService);
 
   protected toggleLanguage(): void {
+    const order = ['EN', 'GE', 'RU'] as const;
     const current = this.translationService.currentLanguage();
-    this.translationService.setLanguage(current === 'EN' ? 'GE' : 'EN');
+    const next = order[(order.indexOf(current) + 1) % order.length];
+    this.translationService.setLanguage(next);
   }
 }

@@ -2,7 +2,7 @@ import { Injectable, signal, inject, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
 
-export type Language = 'EN' | 'GE';
+export type Language = 'EN' | 'GE' | 'RU';
 
 @Injectable({
   providedIn: 'root',

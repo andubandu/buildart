@@ -24,7 +24,7 @@ export class ProjectPanel {
   protected get subtitle() {
     const p = this.project();
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return p.subtitle_en || p.subtitle;
     }
     return p.subtitle;
@@ -33,7 +33,7 @@ export class ProjectPanel {
   protected get location() {
     const p = this.project();
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return p.location_en || p.location;
     }
     return p.location;

@@ -47,7 +47,7 @@ export class ProjectPage {
     const p = this.project();
     if (!p) return undefined;
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return p.subtitle_en || p.subtitle;
     }
     return p.subtitle;
@@ -57,7 +57,7 @@ export class ProjectPage {
     const p = this.project();
     if (!p) return undefined;
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return p.location_en || p.location;
     }
     return p.location;

@@ -29,7 +29,7 @@ export class HomePage {
 
   protected getProjectSubtitle(project: Project): string | undefined {
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return project.subtitle_en || project.subtitle;
     }
     return project.subtitle;
@@ -37,7 +37,7 @@ export class HomePage {
 
   protected getProjectLocation(project: Project): string {
     const lang = this.translationService.currentLanguage();
-    if (lang === 'EN') {
+    if (lang === 'EN' || lang === 'RU') {
       return project.location_en || project.location;
     }
     return project.location;

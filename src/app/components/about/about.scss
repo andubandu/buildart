@@ -64,6 +64,7 @@
 }
 
 .approach-item {
+  min-width: 0;
   padding: 2.5rem;
   background: var(--paper-2);
   border: 1px solid var(--line);
@@ -83,6 +84,8 @@
   font-weight: 700;
   text-transform: uppercase;
   color: var(--ink);
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .approach-item p {

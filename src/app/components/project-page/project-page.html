@@ -20,6 +20,31 @@
             <dd>{{ p.apartments }}</dd>
           </div>
         }
+        @if (p.apartments_available !== null && p.apartments_available !== undefined) {
+          <div
+            class="facts__item"
+            [class.facts__item--sold-out]="p.apartments_available === 0"
+            [class.facts__item--low]="p.apartments_available > 0 && (p.apartments_available <= 5 || (!!p.apartments && p.apartments_available / p.apartments <= 0.25))"
+          >
+            <dt>{{ 'project.apartments_available' | translate }}</dt>
+            <dd>
+              @if (p.apartments_available === 0) {
+                <span class="facts__sold-out">{{ 'project.sold_out' | translate }}</span>
+              } @else {
+                <span>{{ p.apartments_available }}</span>
+                @if (p.apartments) {
+                  <span class="facts__total"> / {{ p.apartments }}</span>
+                }
+              }
+            </dd>
+          </div>
+        }
+        @if (p.floors !== null && p.floors !== undefined) {
+          <div class="facts__item">
+            <dt>{{ 'project.floors' | translate }}</dt>
+            <dd>{{ p.floors }}</dd>
+          </div>
+        }
         @if (p.year) {
           <div class="facts__item">
             <dt>{{ 'project.completion' | translate }}</dt>
@@ -27,6 +52,16 @@
           </div>
         }
       </dl>
+      @if ((p.apartments_available ?? 0) > 0) {
+        <div class="head__cta">
+          <a class="cta-btn cta-btn--primary" href="tel:+995544444303">
+            {{ 'project.call_cta' | translate }}
+          </a>
+          <a class="cta-btn cta-btn--ghost" routerLink="/contact">
+            {{ 'project.contact_cta' | translate }}
+          </a>
+        </div>
+      }
     </header>
     <section class="gallery" [attr.aria-label]="'project.gallery_label' | translate">
       @for (item of galleryItems(); track item.src; let i = $index) {
@@ -55,8 +90,8 @@
               <span class="gallery__badge">{{ item.badge }}</span>
               @if (item.area) {
                 <span class="gallery__area">
-                  <!-- <span class="gallery__area-val">{{ item.area }}</span> -->
-                  <!-- <span class="gallery__area-unit">{{ 'project.apartments_unit' | translate }}</span> -->
+                  <span class="gallery__area-val">{{ item.area }}</span>
+                  <span class="gallery__area-unit">{{ 'project.area_unit' | translate }}</span>
                 </span>
               } @else if (item.tag) {
                 <span class="gallery__tag">{{ item.tag }}</span>
